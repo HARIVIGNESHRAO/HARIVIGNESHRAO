@@ -17,4 +17,4 @@ Computer Science undergraduate | Full Stack Developer | AI/ML Enthusiast
 
 ### Connect with Me
 
-[GitHub](https://github.com/HARIVIGNESHRAO) • [LeetCode](https://leetcode.com/u/hari151/)
+[GitHub](https://github.com/HARIVIGNESHRAO) •
